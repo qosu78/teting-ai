@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Pixel Drift</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="hud">
+        <h1>NEON PIXEL DRIFT</h1>
+        <div class="stats">
+          <span>Score: <strong id="score">0</strong></span>
+          <span>Speed: <strong id="speed">0</strong> km/h</span>
+          <span>Best: <strong id="best">0</strong></span>
+        </div>
+        <p class="controls">Use <kbd>←</kbd> <kbd>→</kbd> to steer, <kbd>↑</kbd> to boost, <kbd>↓</kbd> to brake.</p>
+      </header>
+      <canvas id="game" width="960" height="540" aria-label="pixel racing game"></canvas>
+      <div class="overlay" id="overlay">
+        <h2>Crashed!</h2>
+        <p>Press <kbd>Space</kbd> to restart</p>
+      </div>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
